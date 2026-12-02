@@ -53,8 +53,7 @@ ggplot() +
     alpha = 0.5,
     size = 1
   ) +
-  theme_dk(hide_gridlines = TRUE, hide_legend = FALSE) +
-  theme(axis.text = element_blank())
+  theme_void()
 
 
 # Tigris ------------------------------------------------------------------
@@ -63,7 +62,9 @@ library(tigris)
 
 us_states <- states()
 
-us_states
+us_states |> 
+  ggplot() +
+  geom_sf()
 
 us_states |>
   shift_geometry() |>
@@ -104,23 +105,55 @@ median_income |>
 
 library(rnaturalearth)
 
-ne_countries()
-
 ukraine <-
-  ne_states(
-    country = c("Ukraine")
-  )
+  ne_download(
+    scale = 10,
+    type = "countries"
+  ) |>
+  clean_names() |>
+  filter(admin == "Ukraine") |>
+  select(admin)
 
 ukraine |>
   ggplot() +
   geom_sf()
 
+ukraine_de_jure <-
+  ne_download(
+    scale = 10,
+    type = "admin_0_countries_ukr"
+  ) |>
+  clean_names() |>
+  filter(admin == "Ukraine") |>
+  select(admin) 
 
-# Mapview -----------------------------------------------------------------
+ukraine_de_jure |>
+  ggplot() +
+  geom_sf()
 
-library(mapview)
 
-mapview(ukraine)
+# mapgl -----------------------------------------------------------------
+
+library(mapgl)
+
+maplibre(bounds = ukraine) |>
+  add_fill_layer(
+    id = "ukraine",
+    source = ukraine,
+    fill_color = "orange",
+    fill_opacity = 0.5,
+    fill_outline_color = "white"
+  )
+
+
+maplibre(bounds = ukraine_de_jure) |>
+  add_fill_layer(
+    id = "ukraine_de_jure",
+    source = ukraine_de_jure,
+    fill_color = "orange",
+    fill_opacity = 0.5,
+    fill_outline_color = "white"
+  )
 
 
 # Interactive -------------------------------------------------------------

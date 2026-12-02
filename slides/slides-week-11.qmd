@@ -82,6 +82,7 @@ ggplot(
   geom_line()
 ```
 
+. . .
 
 A. To create one line per district  
 B. To color the lines  
@@ -183,6 +184,8 @@ ggplot() +
 
 ::: {.notes}
 https://davidgohel.github.io/ggiraph/
+
+https://www.youtube.com/watch?v=RapjCA0L0ck
 :::
 
 # Next Week
