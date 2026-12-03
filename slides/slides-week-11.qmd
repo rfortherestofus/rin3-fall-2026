@@ -113,8 +113,6 @@ D. To format percentages
 
 # Advanced Custom Themes {.inverse}
 
-
-
 # Organizations with Public Custom {ggplot2} Themes 
 
 * [The BBC's {bbplot} Package](https://github.com/bbc/bbplot)  
