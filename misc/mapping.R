@@ -30,8 +30,7 @@ snow_and_ice_routes <-
   read_sf("data-raw/Snow_and_Ice_Routes.geojson") |>
   clean_names()
 
-snow_and_ice_routes |>
-  select(priority)
+snow_and_ice_routes
 
 snow_and_ice_routes |>
   ggplot() +
@@ -55,14 +54,15 @@ ggplot() +
   ) +
   theme_void()
 
-
 # Tigris ------------------------------------------------------------------
 
 library(tigris)
 
 us_states <- states()
 
-us_states |> 
+us_states
+
+us_states |>
   ggplot() +
   geom_sf()
 
@@ -79,6 +79,18 @@ kentucky_counties |>
   ggplot() +
   geom_sf()
 
+california_zip_codes <- zctas(state = "California", year = 2010)
+
+california_zip_codes |>
+  ggplot() +
+  geom_sf()
+
+read_sf(
+  "data-raw/USPS_ZIP_Code_Boundaries_Product.gdb"
+) |>
+  ggplot() +
+  geom_sf()
+
 # Median Income -----------------------------------------------------------
 
 library(tidycensus)
@@ -87,7 +99,7 @@ library(scales)
 median_income <-
   get_acs(
     state = "Illinois",
-    geography = "county",
+    geography = "tract",
     variables = "B19013_001",
     geometry = TRUE
   )
@@ -125,7 +137,7 @@ ukraine_de_jure <-
   ) |>
   clean_names() |>
   filter(admin == "Ukraine") |>
-  select(admin) 
+  select(admin)
 
 ukraine_de_jure |>
   ggplot() +
@@ -144,7 +156,6 @@ maplibre(bounds = ukraine) |>
     fill_opacity = 0.5,
     fill_outline_color = "white"
   )
-
 
 maplibre(bounds = ukraine_de_jure) |>
   add_fill_layer(
