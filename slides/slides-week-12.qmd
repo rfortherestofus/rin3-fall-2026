@@ -50,9 +50,7 @@ https://rin3fall2026.rfortherestofus.com/slides/slides-week-12.html
 
 1. You can now slow down the pace of the videos
 
-1. Next week is the last live session, but you can get feedback through end of June
-
-1. Coworking session will happen on **Monday, June 1st, at 10am PT** (not Tuesday)
+1. Next week is the last live session, but you can get feedback through end of December
 
 1. You'll have access to course materials forever!
 
@@ -204,10 +202,10 @@ What is still confusing to you about parameterized reporting?
   
 - Please complete final projects **even if you haven't completed every single lesson**
 
-- Add info about your final project on [this Google Slides presentation](https://docs.google.com/presentation/d/1kDRwjcJP-qjrmSNgkEIGmhg9imfhGWks81-9JANpQog/edit?usp=sharing)
+- Highlight your R in 3 Months journey on [this Google Slides presentation](https://docs.google.com/presentation/d/1EMbx_n2Lts4KxaNnLwac-kb3c_ozA-tGONRlmvN497s/edit)
 
 ::: {.notes}
-Examples from past cohort: https://docs.google.com/presentation/d/1crH3G9yiksU_INYET-UGhIofWMwQQtkJJAjvEwLzyxE/edit?usp=sharing
+Examples from past cohort: https://docs.google.com/presentation/d/1kDRwjcJP-qjrmSNgkEIGmhg9imfhGWks81-9JANpQog/present
 :::
 
 # Next Week
