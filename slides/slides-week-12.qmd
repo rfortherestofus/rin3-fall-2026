@@ -48,8 +48,6 @@ https://rin3fall2026.rfortherestofus.com/slides/slides-week-12.html
   
 # Housekeeping
 
-1. You can now slow down the pace of the videos
-
 1. Next week is the last live session, but you can get feedback through end of December
 
 1. You'll have access to course materials forever!
@@ -59,8 +57,7 @@ https://rin3fall2026.rfortherestofus.com/slides/slides-week-12.html
 
 **Please share in the chat:**  
 
-1. What was one thing you found difficult this week? 
-2. What was one thing you learned this week?
+What Quarto output format do you see yourself using most? And what type of reporting will you do with this output format?
 
 # Parameterized Reporting {.inverse}
 
@@ -79,6 +76,10 @@ Start by talking about reports at OCF
 :::
 
 ## Parameterized Reports We Have Made {.inverse}
+
+::: {.notes}
+https://claritydatastudio.com/services/automated-reports
+:::
 
 ---
 
