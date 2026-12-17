@@ -147,7 +147,7 @@ pre_post_plot(area = "scared")
 ## What You've Done in the Last Three Months {.inverse}
 
 ::: {.notes}
-https://docs.google.com/presentation/d/1kDRwjcJP-qjrmSNgkEIGmhg9imfhGWks81-9JANpQog
+https://docs.google.com/presentation/d/1EMbx_n2Lts4KxaNnLwac-kb3c_ozA-tGONRlmvN497s/edit?slide=id.h7321cdfededd4857_1_42#slide=id.h7321cdfededd4857_1_42
 :::
 
 # Where to Go From Here {.inverse}
