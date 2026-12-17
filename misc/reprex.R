@@ -18,9 +18,9 @@ cbem |>
 library(tidyverse)
 
 diamonds |>
-  mutate(cut = fct_reorder(cut, price)) |>
   group_by(cut) |>
   summarize(avg_price = mean(price)) |>
+  # mutate(cut = fct_reorder(cut, avg_price)) |>
   ggplot(aes(
     x = avg_price,
     y = cut
